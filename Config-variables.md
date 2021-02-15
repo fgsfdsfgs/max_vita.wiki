@@ -11,6 +11,9 @@ The config file is located at `ux0:/data/maxpayne/config.txt`. It is created whe
 | `disable_mipmaps`     | `0`     | `0` or `1`      | Force-disable mipmapping. Saves memory and loading times at the cost of making far away textures look grainy.     |
 | `language`            | `0`     | `0` - `6`       | Which language to use. Requires the language files for this language to be present. See language table below. You can also change the language in-game.    |
 | `crouch_toggle`       | `1`     | `0` or `1`      | Whether crouch should "stick" or not.                                                                             |
+| `character_shadows`   | `1`     | `0 - 2`         | Type of shadows to render. `0` means none, `1` means single blob, `2` means two blobs (one for each foot) |
+| `decal_limit`         | `0.33`  | `0.00 - 1.00`   | Active decal (bullet holes, blood, etc) limit multiplier. Pulling this lower might boost performance. |
+| `debris_limit`        | `0.33`  | `0.00 - 1.00`   | Active debris (bullet casings, empty mags) limit multiplier. Setting this to `0` might boost performance. |
 | `mod_file`            | (none)  | some filename   | Loads an override archive (MPM or RAS) from the `ux0:/data/maxpayne` folder. Existing mods will not work as is.   |
 
 Language table. Note that you can probably skip the .msf files if you want translated text with original audio.
